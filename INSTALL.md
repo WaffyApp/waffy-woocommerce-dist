@@ -1,8 +1,11 @@
 # Waffy Escrow Payment for WooCommerce — Installation & Setup Guide
 
+> **Upgrading from 0.7.2 or earlier:** the webhook URL now carries a secret token and the old
+> URL is refused. Run the setup wizard's **Verify** step again to register the new one.
+
 **Plugin:** Waffy Escrow Payment for WooCommerce
 **Plugin slug:** `waffy-woocommerce`
-**Version:** 0.7.2
+**Version:** 0.8.0
 **License:** GPL-2.0-or-later
 
 Compatible with **WordPress 6.0+** and **WooCommerce 8.0+**, on **PHP 8.1+**.
@@ -117,7 +120,7 @@ organization account ID). Either way, enter the **client secret** and the
 **admin password**, then **Save**.
 
 The banner shows which environment you are setting up. A Sandbox file (its
-addresses contain `dev` or `stg`) is refused while Live is selected, and vice
+addresses contain `dev`, `stg` or `sandbox`) is refused while Live is selected, and vice
 versa — use the *Switch* link the wizard offers.
 
 > Secrets are stored **encrypted** (AES-256-GCM). When you edit the connection
